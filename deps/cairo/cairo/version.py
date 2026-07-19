@@ -4,6 +4,7 @@
 #
 # Extracts the version from cairo-version.h for the meson build files.
 #
+import utils.session
 import os
 import re
 import sys
